@@ -1,6 +1,6 @@
 ![João Vitor Sousa](./banner.svg)
 
-Sou técnico em Automação Industrial pela ETEC Jaraguá e estudante de Engenharia de Software na Cruzeiro do Sul.
+Sou técnico em Automação Industrial pela ETEC Jaraguá e estudante de Engenharia de Software na Cruzeiro do Sul (EAD, curso trancado até janeiro de 2027).
 
 **Busco estágio ou vaga de entrada em TI**, principalmente em Suporte, Service Desk, Help Desk ou Assistente de TI, em São Paulo, no modelo presencial, híbrido ou remoto.
 
@@ -36,4 +36,4 @@ Também: redes básicas (LAN/WAN, TCP/IP, DHCP, DNS), manutenção de hardware e
 | Projeto | O que é | Situação |
 | --- | --- | --- |
 | [Meu portfólio](https://github.com/jaum8800/Meu-portifolio) | Site pessoal em HTML, CSS e JavaScript puro | Em desenvolvimento |
-| [Mist](https://github.com/jaum8800/Mist---Projeto) | Painel de organização pessoal e finanças | Em desenvolvimento, só as telas por enquanto |
+| [Mist](https://github.com/jaum8800/Mist---Projeto) | Painel de finanças, agenda, notas e rotina | Primeira versão no ar: [abrir](https://jaum8800.github.io/Mist---Projeto/) |
