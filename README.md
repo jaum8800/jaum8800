@@ -36,4 +36,4 @@ Também: redes básicas (LAN/WAN, TCP/IP, DHCP, DNS), manutenção de hardware e
 | Projeto | O que é | Situação |
 | --- | --- | --- |
 | [Meu portfólio](https://github.com/jaum8800/Meu-portifolio) | Site pessoal em HTML, CSS e JavaScript puro | Em desenvolvimento |
-| [Mist](https://github.com/jaum8800/Mist---Projeto) | Painel de finanças, agenda, notas e rotina | Primeira versão no ar: [abrir](https://jaum8800.github.io/Mist---Projeto/) |
+| [Mist](https://github.com/jaum8800/Mist-Projeto) | Painel de finanças, agenda, notas e rotina, com visual de aplicativo | Primeira versão no ar: [abrir](https://jaum8800.github.io/Mist-Projeto/) |
