@@ -1,6 +1,6 @@
 ![João Vitor Sousa](./banner.svg)
 
-Sou técnico em Automação Industrial pela ETEC Jaraguá e estudante de Engenharia de Software na Cruzeiro do Sul (EAD, curso trancado até janeiro de 2027).
+Sou técnico em Automação Industrial pela ETEC Jaraguá e estudante de Engenharia de Software na Cruzeiro do Sul.
 
 **Busco estágio ou vaga de entrada em TI**, principalmente em Suporte, Service Desk, Help Desk ou Assistente de TI, em São Paulo, no modelo presencial, híbrido ou remoto.
 
